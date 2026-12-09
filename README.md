@@ -39,7 +39,7 @@ Desktop Operations · Computer Science Enthusiast · CSGO Player
 <!-- RECENT_REPOS:START -->
 | 仓库 Repo | 简介 Description | 语言 Lang | ⭐ | 更新 Updated |
 | --- | --- | --- | --- | --- |
-| [sitxiaochen](https://github.com/sitxiaochen/sitxiaochen) | — | JavaScript | 1 | 2026-12-07 |
+| [sitxiaochen](https://github.com/sitxiaochen/sitxiaochen) | — | JavaScript | 1 | 2026-12-08 |
 | [sitxiaochen.github.io](https://github.com/sitxiaochen/sitxiaochen.github.io) | — | HTML | 0 | 2026-10-27 |
 | [pi-agent](https://github.com/sitxiaochen/pi-agent) | — | PowerShell | 0 | 2026-10-26 |
 | [pi-agents](https://github.com/sitxiaochen/pi-agents) | — | — | 0 | 2026-10-26 |
@@ -50,11 +50,11 @@ Desktop Operations · Computer Science Enthusiast · CSGO Player
 ## 最近动态 / Recent Activity
 
 <!-- RECENT_ACTIVITY:START -->
-- 为 [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) 点星 / Starred [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
-- 为 [w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot) 点星 / Starred [w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot)
-- 为 [traefik/traefik](https://github.com/traefik/traefik) 点星 / Starred [traefik/traefik](https://github.com/traefik/traefik)
-- 为 [netdata/netdata](https://github.com/netdata/netdata) 点星 / Starred [netdata/netdata](https://github.com/netdata/netdata)
-- 为 [memoryoffish/film-director-skill-plugin](https://github.com/memoryoffish/film-director-skill-plugin) 点星 / Starred [memoryoffish/film-director-skill-plugin](https://github.com/memoryoffish/film-director-skill-plugin)
+- 为 [sgl-project/sglang](https://github.com/sgl-project/sglang) 点星 / Starred [sgl-project/sglang](https://github.com/sgl-project/sglang)
+- 为 [aardappel/goose](https://github.com/aardappel/goose) 点星 / Starred [aardappel/goose](https://github.com/aardappel/goose)
+- 为 [goharbor/harbor](https://github.com/goharbor/harbor) 点星 / Starred [goharbor/harbor](https://github.com/goharbor/harbor)
+- 为 [hashicorp/vault](https://github.com/hashicorp/vault) 点星 / Starred [hashicorp/vault](https://github.com/hashicorp/vault)
+- 为 [prometheus/blackbox_exporter](https://github.com/prometheus/blackbox_exporter) 点星 / Starred [prometheus/blackbox_exporter](https://github.com/prometheus/blackbox_exporter)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
