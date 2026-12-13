@@ -39,7 +39,7 @@ Desktop Operations · Computer Science Enthusiast · CSGO Player
 <!-- RECENT_REPOS:START -->
 | 仓库 Repo | 简介 Description | 语言 Lang | ⭐ | 更新 Updated |
 | --- | --- | --- | --- | --- |
-| [sitxiaochen](https://github.com/sitxiaochen/sitxiaochen) | — | JavaScript | 1 | 2026-12-11 |
+| [sitxiaochen](https://github.com/sitxiaochen/sitxiaochen) | — | JavaScript | 1 | 2026-12-12 |
 | [english-word-trainer](https://github.com/sitxiaochen/english-word-trainer) | — | JavaScript | 0 | 2026-12-11 |
 | [sitxiaochen.github.io](https://github.com/sitxiaochen/sitxiaochen.github.io) | — | HTML | 0 | 2026-10-27 |
 | [pi-agent](https://github.com/sitxiaochen/pi-agent) | — | PowerShell | 0 | 2026-10-26 |
@@ -51,11 +51,11 @@ Desktop Operations · Computer Science Enthusiast · CSGO Player
 ## 最近动态 / Recent Activity
 
 <!-- RECENT_ACTIVITY:START -->
+- 在 [sitxiaochen/english-word-trainer](https://github.com/sitxiaochen/english-word-trainer) 新建 branch `main` / Created branch `main` in [sitxiaochen/english-word-trainer](https://github.com/sitxiaochen/english-word-trainer)
 - 在 [sitxiaochen/english-word-trainer](https://github.com/sitxiaochen/english-word-trainer) 发布了 Release / Published a release in [sitxiaochen/english-word-trainer](https://github.com/sitxiaochen/english-word-trainer)
 - 为 [sgl-project/sglang](https://github.com/sgl-project/sglang) 点星 / Starred [sgl-project/sglang](https://github.com/sgl-project/sglang)
 - 为 [aardappel/goose](https://github.com/aardappel/goose) 点星 / Starred [aardappel/goose](https://github.com/aardappel/goose)
 - 为 [goharbor/harbor](https://github.com/goharbor/harbor) 点星 / Starred [goharbor/harbor](https://github.com/goharbor/harbor)
-- 为 [hashicorp/vault](https://github.com/hashicorp/vault) 点星 / Starred [hashicorp/vault](https://github.com/hashicorp/vault)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
