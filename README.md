@@ -39,7 +39,7 @@ Desktop Operations · Computer Science Enthusiast · CSGO Player
 <!-- RECENT_REPOS:START -->
 | 仓库 Repo | 简介 Description | 语言 Lang | ⭐ | 更新 Updated |
 | --- | --- | --- | --- | --- |
-| [sitxiaochen](https://github.com/sitxiaochen/sitxiaochen) | — | JavaScript | 1 | 2026-12-22 |
+| [sitxiaochen](https://github.com/sitxiaochen/sitxiaochen) | — | JavaScript | 1 | 2026-12-23 |
 | [sitxiaochen.github.io](https://github.com/sitxiaochen/sitxiaochen.github.io) | — | HTML | 0 | 2026-12-22 |
 | [mailhub](https://github.com/sitxiaochen/mailhub) | — | TypeScript | 0 | 2026-12-22 |
 | [english-word-trainer](https://github.com/sitxiaochen/english-word-trainer) | — | JavaScript | 0 | 2026-12-11 |
@@ -50,11 +50,11 @@ Desktop Operations · Computer Science Enthusiast · CSGO Player
 ## 最近动态 / Recent Activity
 
 <!-- RECENT_ACTIVITY:START -->
+- 为 [KettuAI/Kettu](https://github.com/KettuAI/Kettu) 点星 / Starred [KettuAI/Kettu](https://github.com/KettuAI/Kettu)
+- 为 [iamdennisme/keeva](https://github.com/iamdennisme/keeva) 点星 / Starred [iamdennisme/keeva](https://github.com/iamdennisme/keeva)
+- 为 [kbykb/CupO-X](https://github.com/kbykb/CupO-X) 点星 / Starred [kbykb/CupO-X](https://github.com/kbykb/CupO-X)
 - 为 [VenenoSix24/agy-trace](https://github.com/VenenoSix24/agy-trace) 点星 / Starred [VenenoSix24/agy-trace](https://github.com/VenenoSix24/agy-trace)
 - 为 [jerrychanf5/NiuMaSaike](https://github.com/jerrychanf5/NiuMaSaike) 点星 / Starred [jerrychanf5/NiuMaSaike](https://github.com/jerrychanf5/NiuMaSaike)
-- 为 [Congee55/Inkstone](https://github.com/Congee55/Inkstone) 点星 / Starred [Congee55/Inkstone](https://github.com/Congee55/Inkstone)
-- 为 [WEP-56/Rally-agent](https://github.com/WEP-56/Rally-agent) 点星 / Starred [WEP-56/Rally-agent](https://github.com/WEP-56/Rally-agent)
-- 为 [aozorae/muse-telegram-bridge](https://github.com/aozorae/muse-telegram-bridge) 点星 / Starred [aozorae/muse-telegram-bridge](https://github.com/aozorae/muse-telegram-bridge)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
