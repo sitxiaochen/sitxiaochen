@@ -39,10 +39,10 @@ Desktop Operations · Computer Science Enthusiast · CSGO Player
 <!-- RECENT_REPOS:START -->
 | 仓库 Repo | 简介 Description | 语言 Lang | ⭐ | 更新 Updated |
 | --- | --- | --- | --- | --- |
-| [sitxiaochen](https://github.com/sitxiaochen/sitxiaochen) | — | JavaScript | 1 | 2026-12-25 |
+| [english-word-trainer](https://github.com/sitxiaochen/english-word-trainer) | — | JavaScript | 0 | 2026-12-26 |
+| [sitxiaochen](https://github.com/sitxiaochen/sitxiaochen) | — | JavaScript | 1 | 2026-12-26 |
 | [sitxiaochen.github.io](https://github.com/sitxiaochen/sitxiaochen.github.io) | — | HTML | 0 | 2026-12-22 |
 | [mailhub](https://github.com/sitxiaochen/mailhub) | — | TypeScript | 0 | 2026-12-22 |
-| [english-word-trainer](https://github.com/sitxiaochen/english-word-trainer) | — | JavaScript | 0 | 2026-12-11 |
 <!-- RECENT_REPOS:END -->
 
 ---
@@ -50,11 +50,11 @@ Desktop Operations · Computer Science Enthusiast · CSGO Player
 ## 最近动态 / Recent Activity
 
 <!-- RECENT_ACTIVITY:START -->
-- 为 [KettuAI/Kettu](https://github.com/KettuAI/Kettu) 点星 / Starred [KettuAI/Kettu](https://github.com/KettuAI/Kettu)
-- 为 [iamdennisme/keeva](https://github.com/iamdennisme/keeva) 点星 / Starred [iamdennisme/keeva](https://github.com/iamdennisme/keeva)
-- 为 [kbykb/CupO-X](https://github.com/kbykb/CupO-X) 点星 / Starred [kbykb/CupO-X](https://github.com/kbykb/CupO-X)
-- 为 [VenenoSix24/agy-trace](https://github.com/VenenoSix24/agy-trace) 点星 / Starred [VenenoSix24/agy-trace](https://github.com/VenenoSix24/agy-trace)
-- 为 [jerrychanf5/NiuMaSaike](https://github.com/jerrychanf5/NiuMaSaike) 点星 / Starred [jerrychanf5/NiuMaSaike](https://github.com/jerrychanf5/NiuMaSaike)
+- 推送 0 个提交到 [sitxiaochen/english-word-trainer](https://github.com/sitxiaochen/english-word-trainer) / Pushed 0 commit(s) to [sitxiaochen/english-word-trainer](https://github.com/sitxiaochen/english-word-trainer)
+- 推送 0 个提交到 [sitxiaochen/english-word-trainer](https://github.com/sitxiaochen/english-word-trainer) / Pushed 0 commit(s) to [sitxiaochen/english-word-trainer](https://github.com/sitxiaochen/english-word-trainer)
+- 推送 0 个提交到 [sitxiaochen/english-word-trainer](https://github.com/sitxiaochen/english-word-trainer) / Pushed 0 commit(s) to [sitxiaochen/english-word-trainer](https://github.com/sitxiaochen/english-word-trainer)
+- 为 [LiteLoaderCC/LiteloaderCC-AntiCheck](https://github.com/LiteLoaderCC/LiteloaderCC-AntiCheck) 点星 / Starred [LiteLoaderCC/LiteloaderCC-AntiCheck](https://github.com/LiteLoaderCC/LiteloaderCC-AntiCheck)
+- 为 [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) 点星 / Starred [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
