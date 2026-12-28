@@ -39,8 +39,8 @@ Desktop Operations · Computer Science Enthusiast · CSGO Player
 <!-- RECENT_REPOS:START -->
 | 仓库 Repo | 简介 Description | 语言 Lang | ⭐ | 更新 Updated |
 | --- | --- | --- | --- | --- |
+| [sitxiaochen](https://github.com/sitxiaochen/sitxiaochen) | — | JavaScript | 1 | 2026-12-27 |
 | [english-word-trainer](https://github.com/sitxiaochen/english-word-trainer) | — | JavaScript | 0 | 2026-12-26 |
-| [sitxiaochen](https://github.com/sitxiaochen/sitxiaochen) | — | JavaScript | 1 | 2026-12-26 |
 | [sitxiaochen.github.io](https://github.com/sitxiaochen/sitxiaochen.github.io) | — | HTML | 0 | 2026-12-22 |
 | [mailhub](https://github.com/sitxiaochen/mailhub) | — | TypeScript | 0 | 2026-12-22 |
 <!-- RECENT_REPOS:END -->
@@ -50,11 +50,11 @@ Desktop Operations · Computer Science Enthusiast · CSGO Player
 ## 最近动态 / Recent Activity
 
 <!-- RECENT_ACTIVITY:START -->
+- 为 [paipiange2/gongzuotai](https://github.com/paipiange2/gongzuotai) 点星 / Starred [paipiange2/gongzuotai](https://github.com/paipiange2/gongzuotai)
 - 推送 0 个提交到 [sitxiaochen/english-word-trainer](https://github.com/sitxiaochen/english-word-trainer) / Pushed 0 commit(s) to [sitxiaochen/english-word-trainer](https://github.com/sitxiaochen/english-word-trainer)
 - 推送 0 个提交到 [sitxiaochen/english-word-trainer](https://github.com/sitxiaochen/english-word-trainer) / Pushed 0 commit(s) to [sitxiaochen/english-word-trainer](https://github.com/sitxiaochen/english-word-trainer)
 - 推送 0 个提交到 [sitxiaochen/english-word-trainer](https://github.com/sitxiaochen/english-word-trainer) / Pushed 0 commit(s) to [sitxiaochen/english-word-trainer](https://github.com/sitxiaochen/english-word-trainer)
 - 为 [LiteLoaderCC/LiteloaderCC-AntiCheck](https://github.com/LiteLoaderCC/LiteloaderCC-AntiCheck) 点星 / Starred [LiteLoaderCC/LiteloaderCC-AntiCheck](https://github.com/LiteLoaderCC/LiteloaderCC-AntiCheck)
-- 为 [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) 点星 / Starred [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
